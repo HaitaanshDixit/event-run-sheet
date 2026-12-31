@@ -10,6 +10,45 @@ No AI in this app and no AI key. Claude connects to it through MCP and does all 
 
 A wedding can have twenty vendors working from one plan. The plan usually lives in a document or a chat message, so it is out of date as soon as something runs late. Claude can write a good schedule, but it can't give twenty people a page that stays current, collect their progress, or move everyone's times during the event. Daycue does that part.
 
+## How to use Daycue as an event planner
+
+You need a browser and a [Claude](https://claude.ai) account. There is nothing to install. A free Claude plan works, but it allows only one custom connector.
+
+### 1. Create your account
+
+Open the [login page](https://event-run-sheet.vercel.app/login), choose **Create an account**, and enter your name, email and a password. If you were given a demo login, use that instead.
+
+### 2. Connect Claude (once)
+
+1. In Daycue, open [Connect Claude](https://event-run-sheet.vercel.app/connect) and press **Copy link**. This link is private, so don't share it.
+2. In Claude, open the [connectors page](https://claude.ai/customize/connectors), choose **Add**, then **Add custom connector**.
+3. Paste the link and name it Daycue. If Claude asks how to sign in, choose **No sign-in**.
+
+On a Claude Team or Enterprise plan, an owner has to add the connector first. [Claude's guide](https://support.claude.com/en/articles/11175166-get-started-with-custom-connectors-using-remote-mcp) has more help.
+
+### 3. Ask Claude for a run sheet
+
+Start a [new chat in Claude](https://claude.ai/new), check that Daycue is turned on, and describe your event. For example:
+
+> Make a run sheet for the Mehta wedding on 14 February 2027 at Leela Palace, Bengaluru. Decor by Bloom Studio from 10 am, Sharma Caterers set up at 4, baraat at 5:30 with DJ Rohan, pheras at 7, dinner at 8:30, photos by Lens & Light all evening, vidaai at half past midnight.
+
+Allow the action if Claude asks. Claude replies with a link to your draft.
+
+### 4. Check and edit the draft
+
+Open that link, or find the event under [Run sheets](https://event-run-sheet.vercel.app/app). Press **Edit** next to a task to change its time, vendor, place or notes. **Add a task** and **Add a vendor** are on the same page.
+
+### 5. Publish and share
+
+Press **Publish to vendors**. Then, under **Vendors**, press **Copy link** or **WhatsApp** next to each name to send them their page. Press **Open** to see what they will see. Vendors don't need an account.
+
+### 6. Run the event
+
+- Keep the run sheet open. It shows what is done, happening now and late.
+- Vendors press **Mark as done** on their own page, and it shows on yours within seconds.
+- If things run late, press **+5**, **+10**, **+20** or **+30 min**. You can move every open task, or only those from one task on.
+- You can also tell Claude: "We're running 20 minutes late from the baraat onwards", "Give the family portraits to DJ Rohan", or "What is still not done?"
+
 ## System design
 
 ```mermaid
