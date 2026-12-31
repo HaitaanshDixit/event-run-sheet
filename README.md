@@ -18,7 +18,7 @@ With the app running, `npm test` checks the whole flow, including the MCP connec
 ## Put it live
 
 1. Import this repository in Vercel.
-2. Add a Neon Postgres database to the project from Vercel's Storage tab. It sets `DATABASE_URL`.
+2. Add a Neon Postgres database to the project from Vercel's Storage tab, in Singapore to match `vercel.json`. It sets `DATABASE_URL`.
 3. Redeploy.
 
 ## Connect Claude
