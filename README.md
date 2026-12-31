@@ -117,10 +117,10 @@ Both have a free plan, and this first version runs on them.
 
 The assignment asked for a business that runs on Claude with no AI inside it. Daycue meets each requirement:
 
-Work from Claude -> A typed request creates a real run sheet in the app
-Let a person change it -> The planner edits every task, vendor and detail, then publishes
-Be live on the internet -> It runs at https://event-run-sheet.vercel.app
-Have no AI inside -> It has no AI service, library or key
+1. Work from Claude -> A typed request creates a real run sheet in the app
+2. Let a person change it -> The planner edits every task, vendor and detail, then publishes
+3. Be live on the internet -> It runs at https://event-run-sheet.vercel.app
+4. Have no AI inside -> It has no AI service, library or key
 
 Claude writes the plan once. Daycue keeps it live, shares it with everyone who needs it, and keeps working after the chat ends. The planner's Claude plan covers the AI, so Daycue only pays for hosting.
 
