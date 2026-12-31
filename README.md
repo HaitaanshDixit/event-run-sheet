@@ -4,7 +4,7 @@ Live run sheets for event planners. The planner describes an event to Claude, Cl
 
 **Live app: https://event-run-sheet.vercel.app**
 
-There is no AI inside this app and no AI key. The planner's own Claude does the thinking.
+No AI in this app and no AI key. Claude connects to it through MCP and does all the thinking.
 
 ## The problem
 
