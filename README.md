@@ -2,7 +2,7 @@
 
 Live run sheets for event planners. The planner's own Claude turns notes into a timed schedule, the planner edits and publishes it, and each vendor ticks off their tasks from a private link.
 
-There is no AI in this app and no AI key. Claude connects to it through MCP and does all the thinking.
+No AI in this app and no AI key. Claude connects to it through MCP and does all the thinking.
 
 ## Run it locally
 
