@@ -115,7 +115,7 @@ Both have a free plan, and this first version runs on them.
 
 ## Conclusion
 
-The assignment asked for a business that runs on Claude with no AI inside it. Daycue meets each requirement:
+Volopay asked for a business that runs on Claude with no AI inside it. Daycue meets each requirement:
 
 1. Work from Claude -> A typed request creates a real run sheet in the app
 2. Let a person change it -> The planner edits every task, vendor and detail, then publishes
